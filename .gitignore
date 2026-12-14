@@ -1,0 +1,32 @@
+# Local data and release-managed game files.
+/data/admin_buff.key
+/data/certs/
+/data/packet_log/
+/data/*.sqlite3-wal
+/data/*.sqlite3-shm
+/data/*.sqlite3-journal
+/runtime/state/
+*.log
+*.pid
+__pycache__/
+*.pyc
+.work/
+.dist/
+/data/bangbang.sqlite3
+/data/fileList_unpacked.xml
+/data/xmlpack/
+/runtime/python/
+/www/rez/
+/www/assets/
+/www/html5/assets/
+/www/html5/assets_m*/
+/www/html5/vendor_m*/
+/www/html5/*_catalog.json
+/www/html5/*_manifest.json
+
+# Other local development artifacts.
+/flash/
+/AGENTS.md
+/protocol_*.json
+/data/*test*.sqlite3
+**/provenance/

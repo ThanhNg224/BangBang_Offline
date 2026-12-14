@@ -1,0 +1,20 @@
+{
+  "tag": "v1.0.0-portable",
+  "archives": [
+    {
+      "name": "BangBang-Windows.zip",
+      "size": 30228945,
+      "sha256": "8b1753904e6ee88937656747ed4f8f414daa5a7952901f5d0496a6317ac5af8b"
+    },
+    {
+      "name": "BangBang-Assets-Legacy.zip",
+      "size": 822425633,
+      "sha256": "50ee058ce53c8296905296c11025ef8d7ed1f2992df5a9140082c1eb5d68fb52"
+    },
+    {
+      "name": "BangBang-Assets-HTML5.zip",
+      "size": 1974007551,
+      "sha256": "2ebaef45464085ef25b139fbecdb194e38a3407539937f6ce3227da53921fb77"
+    }
+  ]
+}
